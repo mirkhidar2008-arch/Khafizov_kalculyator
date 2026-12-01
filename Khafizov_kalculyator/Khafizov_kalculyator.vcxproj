@@ -139,7 +139,12 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="Khafizov_kalculyator.cpp" />
+    <ClCompile Include="CS.cpp" />
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="Pipe.cpp" />
+    <ClInclude Include="CS.h" />
+    <ClInclude Include="Pipe.h" />
+    <ClInclude Include="utils.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
