@@ -14,6 +14,7 @@ public:
 
 	CS() : id(nextId++) {}
 	int GetId() const { return id; }
+	static int GetNextId() { return nextId; }
 	static void SetNextId(int value) { nextId = value; }
 	double GetIdlePercent() const
 	{
